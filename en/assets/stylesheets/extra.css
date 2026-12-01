@@ -281,6 +281,16 @@
   color: var(--md-typeset-color);
 }
 
+/* Embedded maps give their legend popup z-index: 2 in each page's <style>
+   block, the same value the theme gives the floating table-of-contents
+   button on small screens. With no stacking context of their own, the
+   legend won that tie on DOM order and covered the button. Isolating the
+   map keeps its internal z-indexes local, so the map as a whole stays
+   below the theme's fixed controls. */
+#map {
+  isolation: isolate;
+}
+
 .md-announce svg {
   height: 1rem;
   vertical-align: middle;
