@@ -5664,7 +5664,9 @@
                   
 
 
-<h1 id="utilisation-de-wget-pour-les-donnees-du-datamart-du-smc">Utilisation de wget pour les données du Datamart du <abbr title="Service météorologique du Canada">SMC</abbr><a class="headerlink" href="#utilisation-de-wget-pour-les-donnees-du-datamart-du-smc" title="Permanent link">&para;</a></h1>
+
+
+  <h1 id="utilisation-de-wget-pour-les-donnees-du-datamart-du-smc">Utilisation de wget pour les données du Datamart du <abbr title="Service météorologique du Canada">SMC</abbr><a class="headerlink" href="#utilisation-de-wget-pour-les-donnees-du-datamart-du-smc" title="Permanent link">&para;</a></h1>
 <p>Avant d'utiliser 'wget', les usagers doivent considérer l'utilisation du <a href="../amqp/">service de récupération de données AMQPS</a> et réviser la <a href="../../usage-policy/">politique d'utilisation des services de données</a>.</p>
 <p>Cette brève page d’exemples et de notes d’utilisation illustre les possibilités de téléchargement de données en lots, sélectionnées dans la base de données ouvertes du Datamart du <abbr title="Service météorologique du Canada">SMC</abbr>. Veuillez vous référer au manuel officiel de <a href="https://www.gnu.org/software/wget/">wget</a> (lien externe, en anglais seulement) pour de plus amples détails. Les exemples ci-dessous ont été testés sous Linux et sous l’invite de commande de Windows XP.</p>
 <p>Ces exemples sont donnés pour des cas d'utilisation à caractère unique, ou pour accèder à des données dans le passé. Pour récupérer les données en temps réel, nous engageons fortement les usagers à utiliser le <a href="../../msc-datamart/amqp/">Protocole avancé de mise en file d'attente des messages (<abbr title="Advanced Message Queuing Protocol (protocole de messagerie avancé)">AMQP</abbr>)</a>.</p>
@@ -5700,6 +5702,10 @@ wget -nd -r -l1 -A '*GeopotentialHeight_Isbl-0175*.grib2' https://dd.meteo.gc.ca
 <ul>
 <li>Notez l’utilisation de l’option <code>-R</code> pour rejeter les champs isobariques à 100 et 200 hPa</li>
 </ul>
+  
+
+
+
 
 
 
