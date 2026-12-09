@@ -394,6 +394,15 @@
   flex-shrink: 0;
 }
 
+/* In-page section list (overrides/partials/section-list.html) only stands
+   in for the sidebar while the sidebar is folded into the drawer; at and
+   above the theme's 76.25em breakpoint it would just repeat it. */
+@media screen and (min-width: 76.25em) {
+  .section-list {
+    display: none;
+  }
+}
+
 /* Consistent image height for theme cards */
 .theme-cards img {
   width: 100%;

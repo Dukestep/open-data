@@ -5664,7 +5664,9 @@
                   
 
 
-<h1 id="use-of-wget-for-the-msc-datamart-data">Use of wget for the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart data<a class="headerlink" href="#use-of-wget-for-the-msc-datamart-data" title="Permanent link">&para;</a></h1>
+
+
+  <h1 id="use-of-wget-for-the-msc-datamart-data">Use of wget for the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart data<a class="headerlink" href="#use-of-wget-for-the-msc-datamart-data" title="Permanent link">&para;</a></h1>
 <p>Before using 'wget', users should consider using the <a href="../amqp/">AMQPS data retrieval service</a> and review the <a href="../../usage-policy/">service usage policy</a>.</p>
 <p>Here is a brief set of examples and usage notes, offered here to illustrate the possibilities for selective batch downloading from the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart open data server. Please refer to the official <a href="https://www.gnu.org/software/wget/">wget</a> manual for detailed usage. Examples shown here were tested under Linux and the Windows XP command line.</p>
 <p>These examples are given for single use cases, or to access past data. To retrieve data in real time, we strongly encourage users to use the <a href="../amqp/">Advanced Message Queuing Protocol (<abbr title="Advanced Message Queuing Protocol">AMQP</abbr>)</a>.</p>
@@ -5700,6 +5702,10 @@ wget -nd -r -l1 -A '*GeopotentialHeight_Isbl-0175*.grib2' https://dd.meteo.gc.ca
 <ul>
 <li>The use of the <code>-R</code> switch to reject isobaric fields at 100 and 200 mb</li>
 </ul>
+  
+
+
+
 
 
 

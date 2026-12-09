@@ -5509,7 +5509,9 @@
                   
 
 
-<h1 id="global-environmental-emulator-gdps-geml-data-in-grib2-format">Global Environmental eMuLator (<abbr title="Global Deterministic Prediction System">GDPS</abbr>-GEML) data in <abbr title="GRIdded Binary edition 2">GRIB2</abbr> format<a class="headerlink" href="#global-environmental-emulator-gdps-geml-data-in-grib2-format" title="Permanent link">&para;</a></h1>
+
+
+  <h1 id="global-environmental-emulator-gdps-geml-data-in-grib2-format">Global Environmental eMuLator (<abbr title="Global Deterministic Prediction System">GDPS</abbr>-GEML) data in <abbr title="GRIdded Binary edition 2">GRIB2</abbr> format<a class="headerlink" href="#global-environmental-emulator-gdps-geml-data-in-grib2-format" title="Permanent link">&para;</a></h1>
 <p>The Global Environmental eMuLator (GEML) is a component of the <a href="../readme_gdps/">experimental Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>)</a> and is an artificial intelligence (AI)-based weather emulator trained on past atmospheric states.</p>
 <p>More specifically, this GEML model is based on data compatible with the ¼°, 13-level version of the <a href="https://www.science.org/doi/10.1126/science.adi2336">GraphCast model (Lam et al. 2023)</a> from DeepMind. It was trained and refined by <abbr title="Environment and Climate Change Canada">ECCC</abbr>, using ECMWF’s ERA5 data (1979-2016) and operational analyses (2016-2021). The <a href="https://huggingface.co/ECCC-ASTD-MRD/geml">weights have been recalculated</a> and are also available to the public.</p>
 <p>Forecasts are carried out twice daily, each with a 10-day lead time. It generates the reference large-scale temperature and horizontal wind fields, toward which <abbr title="Global Deterministic Prediction System">GDPS</abbr>’s GEM forecasts are spectrally nudged. The geographical coverage is global with a horizontal resolution of 28 km. Data is available on 13 pressure levels, and employs a uniform latitude–longitude grid with 0.25-degree grid resolution. Six atmospheric variables defined on the 13 pressure levels, along with 4 surface variables are available every 6 hours.</p>
@@ -5593,6 +5595,10 @@
 <p>If you have any questions about this data, please <a href="https://weather.gc.ca/mainmenu/contact_us_e.html">contact us</a>.</p>
 <h2 id="announcements-from-the-dd_info-mailing-list">Announcements from the dd_info mailing list<a class="headerlink" href="#announcements-from-the-dd_info-mailing-list" title="Permanent link">&para;</a></h2>
 <p>Announcements related to this dataset are available in the <a href="https://comm.collab.science.gc.ca/mailman3/postorius/lists/dd_info/">dd_info list</a>.</p>
+  
+
+
+
 
 
 
